@@ -1,0 +1,13 @@
+region             = "ap-south-1"
+project            = "webapp"
+environment        = "prod"
+vpc_cidr           = "10.20.0.0/16"
+single_nat_gateway = false
+certificate_arn    = "arn:aws:acm:ap-south-1:123456789012:certificate/replace-me"
+zone_id            = "Z0123456789EXAMPLE"
+domain_name        = "app.example.com"
+instance_type      = "t3.medium"
+min_size           = 2
+max_size           = 6
+db_instance_class  = "db.r7g.large"
+db_multi_az        = true
